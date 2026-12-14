@@ -37,11 +37,13 @@ draft: false
 
 配置文件会定期更新，链接失效可前往交流群获取最新版本：
 
-- **夸克网盘（11.12更新）**：[https://pan.quark.cn/s/895e9f023fb6](https://pan.quark.cn/s/895e9f023fb6)
+- **UC网盘12.12**：[https://drive.uc.cn/s/28cbd4a60bdd4?public=1](https://drive.uc.cn/s/28cbd4a60bdd4?public=1)
 
-- **UC网盘（未更新）**：[https://drive.uc.cn/s/28cbd4a60bdd4?public=1](https://drive.uc.cn/s/28cbd4a60bdd4?public=1)
+- **夸克网盘**：[https://pan.quark.cn/s/895e9f023fb6](https://pan.quark.cn/s/895e9f023fb6)
 
-- **百度网盘（未更新）**：[https://pan.baidu.com/s/1sP5hhd8zi_WmMG3X7Lqylg?pwd=6666](https://pan.baidu.com/s/1sP5hhd8zi_WmMG3X7Lqylg?pwd=6666)（提取码：`6666`）
+
+
+- **百度网盘**：[https://pan.baidu.com/s/1sP5hhd8zi_WmMG3X7Lqylg?pwd=6666](https://pan.baidu.com/s/1sP5hhd8zi_WmMG3X7Lqylg?pwd=6666)（提取码：`6666`）
 
 :::tip[💡 建议收藏本页面]
 配置文件定期更新，页面加载异常时重新复制网盘内最新链接导入客户端即可。
