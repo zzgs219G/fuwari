@@ -37,10 +37,11 @@ draft: false
 
 配置文件会定期更新，链接失效可前往交流群获取最新版本：
 
-- **UC网盘**：[https://drive.uc.cn/s/28cbd4a60bdd4?public=1](https://drive.uc.cn/s/28cbd4a60bdd4?public=1)
+- **UC网盘**：
+[https://drive.uc.cn/s/28cbd4a60bdd4?public=1](https://drive.uc.cn/s/28cbd4a60bdd4?public=1)
 
-- **夸克网盘**：[https://pan.quark.cn/s/895e9f023fb6](https://pan.quark.cn/s/895e9f023fb6)
-
+- **夸克网盘**：
+[https://pan.quark.cn/s/4f89d4801a5b](https://pan.quark.cn/s/4f89d4801a5b)
 
 
 :::tip[💡 建议收藏本页面]
