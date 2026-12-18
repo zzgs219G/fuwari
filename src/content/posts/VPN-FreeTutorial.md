@@ -15,7 +15,7 @@ draft: false
 
 :::important[💎 配置来源与使用边界]
 所有网络配置文件仅为本人日常学习查阅开源项目自用收集，**仅限小范围技术开发者交流分享**；禁止全网无限制批量转发、打包售卖、大规模公开扩散，禁止用于任何商业用途。  
-👉 **技术交流QQ群**：[点击加入QQ群](https://qun.qq.com/universal-share/share?ac=1&authKey=xI021LBN4vUGBkGlHwd41KaQ0iCM5ocRmZSKnuCIFO6rvZT6e4jCQxfv8cUsl%2FOK&busi_data=eyJncm91cENvZGUiOiI1ODM4OTMyNzYiLCJ0b2tlbiI6Ilg3ZUZLOEswSGwxMTZnNlJ5eFF5YWM3Z2g2Qkt2MjVPMTd6R3JJSnQ5WU5pTFBmWmFYb0llY3ZsTGh5VngxTzYiLCJ1aW4iOiIzODA3MDY5NzMxIn0%3D&data=LB1eELZVflje4Wf7xxDWHXiCIs5O6i1zbNM7Evns5Iol6PuABkCyaTlHIK5ZyY-EsgSdY8iGrVkWAOT784IJag&svctype=4&tempid=h5_group_info)
+👉 **技术交流QQ群**：[点击加入QQ群](https://qun.qq.com/universal-share/share?ac=1&authKey=O6lX5PeEt4p%2FjXHCFm5ze4a0k%2BsChetL7rdtBKXnltPeJimMuERHCnM2RzHTtF6i&busi_data=eyJncm91cENvZGUiOiIxMTM4MzA2MzAzIiwidG9rZW4iOiJ3UFBLWHd4TGN4TnNnTzZnbmdiZmN4MUVYZ0NNU0dSNGVqUXAwUGc1YklKcFVkZ1p3QWhHT1BjK05UeWIvTFJHIiwidWluIjoiMzgwNzA2OTczMSJ9&data=v9SR8U6ZBK2Y1F4C2DqcNvOW_z8Bzz34BakZe4osgm_N355m21xUMPMdwlCYzOMqMgEMmRCe-GJe0SGBxE2odg&svctype=4&tempid=h5_group_info)
 :::
 
 ---
@@ -37,13 +37,11 @@ draft: false
 
 配置文件会定期更新，链接失效可前往交流群获取最新版本：
 
-- **UC网盘12.12**：[https://drive.uc.cn/s/28cbd4a60bdd4?public=1](https://drive.uc.cn/s/28cbd4a60bdd4?public=1)
+- **UC网盘**：[https://drive.uc.cn/s/28cbd4a60bdd4?public=1](https://drive.uc.cn/s/28cbd4a60bdd4?public=1)
 
 - **夸克网盘**：[https://pan.quark.cn/s/895e9f023fb6](https://pan.quark.cn/s/895e9f023fb6)
 
 
-
-- **百度网盘**：[https://pan.baidu.com/s/1sP5hhd8zi_WmMG3X7Lqylg?pwd=6666](https://pan.baidu.com/s/1sP5hhd8zi_WmMG3X7Lqylg?pwd=6666)（提取码：`6666`）
 
 :::tip[💡 建议收藏本页面]
 配置文件定期更新，页面加载异常时重新复制网盘内最新链接导入客户端即可。
